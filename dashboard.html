@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome <span id="userName"></span></h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>❤️ Heart Rate</h2>
+            <p id="heartRate">-- bpm</p>
+        </div>
+
+        <div class="card">
+            <h2>😴 Sleep</h2>
+            <p id="sleep">-- hrs</p>
+        </div>
+
+        <div class="card">
+            <h2>🚶 Steps</h2>
+            <p id="steps">-- steps</p>
+        </div>
+
+    </div>
+
+    <button onclick="updateData()">Refresh Data</button>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
